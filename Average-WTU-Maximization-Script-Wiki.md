@@ -1,4 +1,4 @@
-### WTU Optimization Script:
+### Average WTU Maximization:
 
 #### What WTUs are:
 
